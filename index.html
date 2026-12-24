@@ -948,7 +948,7 @@ function trBarHTML(on, busy, failed, progress){
   else if(failed) note = '<span class="tr-note err">번역을 불러오지 못했어요<button id="trRetry" type="button">다시 시도</button></span>';
   return '<div class="tr-bar">'
     + '<button id="trBtn" class="tr-btn" type="button" aria-pressed="' + (on ? 'true' : 'false') + '">'
-    +   '<span class="dot"></span>한국어 한줄 번역</button>'
+    +   '<span class="dot"></span>한국어 번역</button>'
     + note
     + '</div>';
 }
